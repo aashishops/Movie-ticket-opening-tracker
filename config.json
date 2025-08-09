@@ -1,0 +1,13 @@
+{
+    "urls": [
+        "https://www.district.in/movies/inox-the-marina-mall-omr-egatoor-chennai-in-chennai-CD1020778?fromdate=2025-08-14",
+        "https://in.bookmyshow.com/cinemas/chennai/inox-the-marina-mall-omr/buytickets/INTO/20250814",
+        "https://www.district.in/movies/ags-cinemas-omr-navlur-chennai-in-chennai-CD10185?fromdate=2025-08-14",
+        "https://in.bookmyshow.com/cinemas/chen/ags-cinemas-omr-navlur/buytickets/ACON/20250814"
+    ],
+    "check_interval_minutes": 1,
+    "telegram_token": "${TELEGRAM_TOKEN}",
+    "chat_id": "${TELEGRAM_CHAT_ID}",
+    "keywords_available": ["Coolie"],
+    "keywords_coming_soon": ["No Shows"]
+}

@@ -1,0 +1,57 @@
+{
+    "https://www.district.in/movies/inox-the-marina-mall-omr-egatoor-chennai-in-chennai-CD1020778?fromdate=2025-08-14": {
+        "hash": "83ee53e874082b39630c18bf00893d9b7878e761654f85b4afd6b15780ab6b57",
+        "status": false,
+        "final_url": "https://www.district.in/movies/inox-the-marina-mall-omr-egatoor-chennai-in-chennai-CD1020778?fromdate=2025-08-14"
+    },
+    "https://in.bookmyshow.com/cinemas/chennai/inox-the-marina-mall-omr/buytickets/INTO/20250814": {
+        "hash": "6ba1debc6133c299775e892c1366078074ab189298f032bd79ceae350f917aab",
+        "status": true,
+        "final_url": "https://in.bookmyshow.com/cinemas/chennai/inox-the-marina-mall-omr/buytickets/INTO/20250809"
+    },
+    "https://in.bookmyshow.com/cinemas/chennai/pvr-heritage-rsl-ecr-chennai/buytickets/PVHR/20250814": {
+        "hash": "c45c18e4d27ea4937ef3ba47c72191fb5cfa1439bbaa951e14ed7a38de8be8d2",
+        "status": true,
+        "final_url": "https://in.bookmyshow.com/cinemas/chennai/pvr-heritage-rsl-ecr-chennai/buytickets/PVHR/20250814"
+    },
+    "https://www.district.in/movies/ags-cinemas-omr-navlur-chennai-in-chennai-CD10185?fromdate=2025-08-14": {
+        "hash": "b008f433befbf30dd309c5c14432f82e2f67ff119fae94fcdbc9761a98865ff1",
+        "status": false,
+        "final_url": "https://www.district.in/movies/ags-cinemas-omr-navlur-chennai-in-chennai-CD10185?fromdate=2025-08-14"
+    },
+    "https://in.bookmyshow.com/cinemas/chen/ags-cinemas-omr-navlur/buytickets/ACON/20250809": {
+        "hash": "61c650fe74cf002f1f61f7007780debe6e9ee1fb7a011eff656b76ed5535d92c",
+        "status": true,
+        "final_url": "https://in.bookmyshow.com/cinemas/chen/ags-cinemas-omr-navlur/buytickets/ACON/20250809"
+    },
+    "https://www.district.in/movies/ags-cinemas-omr-navlur-chennai-in-chennai-CD10185?fromdate=2025-08-19": {
+        "hash": "bb892cd5bd8b9d5804a0aa24e1ed6ddcf252c46f0f24d5cf172876f0d0eb0132",
+        "status": false,
+        "final_url": "https://www.district.in/movies/ags-cinemas-omr-navlur-chennai-in-chennai-CD10185?fromdate=2025-08-19"
+    },
+    "https://www.district.in/movies/ags-cinemas-omr-navlur-chennai-in-chennai-CD10185?fromdate=2025-08-10": {
+        "hash": "31ba0575a194765f84bff87aa0c98be84a734714cac2a6ac00e863e042140f70",
+        "status": null,
+        "final_url": "https://www.district.in/movies/ags-cinemas-omr-navlur-chennai-in-chennai-CD10185?fromdate=2025-08-10"
+    },
+    "https://www.district.in/movies/thalaivan-thalaivii-movie-tickets-in-chennai-MV197075": {
+        "hash": "151b3c51cbd457f0749cdbc42c0367fe044b78441b1f26fb2078d4948e4d5e70",
+        "status": true,
+        "final_url": "https://www.district.in/movies/thalaivan-thalaivii-movie-tickets-in-chennai-MV197075"
+    },
+    "https://in.bookmyshow.com/movies/chennai/coolie/buytickets/ET00395817/20250814": {
+        "hash": "d9a343fcf8e6816484565b8acc2caad504e2cf51fc351d41f7631014c3c2c2f5",
+        "status": null,
+        "final_url": "https://in.bookmyshow.com/movies/chennai/coolie/buytickets/ET00395817/20250814"
+    },
+    "https://www.district.in/movies/coolie-movie-tickets-in-chennai-MV172677": {
+        "hash": "360c69d189eee54e863f5401ef1817d69c6c897abc839c91ab130b944e25c5ca",
+        "status": null,
+        "final_url": "https://www.district.in/movies/coolie-movie-tickets-in-chennai-MV172677"
+    },
+    "https://in.bookmyshow.com/cinemas/chen/ags-cinemas-omr-navlur/buytickets/ACON/20250810": {
+        "hash": "eac6fc70553e31ab3c1ca0edf333dde7a274e0da8c5acea056c5fa2622ec49ff",
+        "status": true,
+        "final_url": "https://in.bookmyshow.com/cinemas/chen/ags-cinemas-omr-navlur/buytickets/ACON/20250810"
+    }
+}
